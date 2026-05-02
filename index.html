@@ -36,38 +36,233 @@
       <section class="content-cards-section" aria-label="콘텐츠 카드 목록">
         <h2 class="section-title">인기 콘텐츠</h2>
         <div class="content-cards-grid">
-          <article class="content-card">
-            <h3 class="content-card-title">콘텐츠 카드 1</h3>
-            <p class="content-card-text">간단한 설명 텍스트</p>
-          </article>
-          <article class="content-card">
-            <h3 class="content-card-title">콘텐츠 카드 2</h3>
-            <p class="content-card-text">간단한 설명 텍스트</p>
-          </article>
-          <article class="content-card">
-            <h3 class="content-card-title">콘텐츠 카드 3</h3>
-            <p class="content-card-text">간단한 설명 텍스트</p>
-          </article>
-          <article class="content-card">
-            <h3 class="content-card-title">콘텐츠 카드 4</h3>
-            <p class="content-card-text">간단한 설명 텍스트</p>
-          </article>
-          <article class="content-card">
-            <h3 class="content-card-title">콘텐츠 카드 5</h3>
-            <p class="content-card-text">간단한 설명 텍스트</p>
-          </article>
-          <article class="content-card">
-            <h3 class="content-card-title">콘텐츠 카드 6</h3>
-            <p class="content-card-text">간단한 설명 텍스트</p>
-          </article>
-          <article class="content-card">
-            <h3 class="content-card-title">콘텐츠 카드 7</h3>
-            <p class="content-card-text">간단한 설명 텍스트</p>
-          </article>
-          <article class="content-card">
-            <h3 class="content-card-title">콘텐츠 카드 8</h3>
-            <p class="content-card-text">간단한 설명 텍스트</p>
-          </article>
+          <div class="modal-item">
+            <input type="checkbox" id="modal-red-notice" class="modal-toggle-checkbox" aria-hidden="true" />
+            <label class="content-card" for="modal-red-notice" aria-label="레드 노티스 상세 정보 열기">
+              <img
+                class="content-card-image"
+                src="https://image.tmdb.org/t/p/w500/lAXONuqg41NwUMuzMiFvicDET9Y.jpg"
+                alt="레드 노티스 포스터"
+              />
+              <div class="content-card-body">
+                <h3 class="content-card-title">레드 노티스</h3>
+                <p class="content-card-text">전 세계 상위권 액션 코미디</p>
+              </div>
+            </label>
+            <div class="modal-container">
+              <label class="modal-overlay" for="modal-red-notice" aria-label="상세 정보 닫기"></label>
+              <article class="content-modal" role="dialog" aria-modal="true" aria-label="레드 노티스 상세 정보">
+                <label class="modal-close-button" for="modal-red-notice" aria-label="상세 정보 닫기">✕</label>
+                <div class="modal-hero" style="background-image: url('https://image.tmdb.org/t/p/original/lAXONuqg41NwUMuzMiFvicDET9Y.jpg');">
+                  <div class="modal-gradient"></div>
+                  <div class="modal-content">
+                    <p class="modal-logo">레드 노티스</p>
+                    <div class="modal-meta">
+                      <span>2021</span><span>15+</span><span>영화</span><span>액션</span><span>코미디</span>
+                    </div>
+                    <p class="modal-description">FBI 최고의 프로파일러가 세계 정상급 도둑 두 명과 얽히며 벌어지는 글로벌 추격전. 반전과 팀플레이가 빠르게 이어지는 오락 액션 영화.</p>
+                    <a class="modal-play-button" href="#">시작하기</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="modal-item">
+            <input type="checkbox" id="modal-bird-box" class="modal-toggle-checkbox" aria-hidden="true" />
+            <label class="content-card" for="modal-bird-box" aria-label="버드 박스 상세 정보 열기">
+              <img class="content-card-image" src="https://image.tmdb.org/t/p/w500/7gKI9hpEMcZUQpNgKrkDzJpbnNS.jpg" alt="버드 박스 포스터" />
+              <div class="content-card-body">
+                <h3 class="content-card-title">버드 박스</h3>
+                <p class="content-card-text">넷플릭스 대표 스릴러 영화</p>
+              </div>
+            </label>
+            <div class="modal-container">
+              <label class="modal-overlay" for="modal-bird-box" aria-label="상세 정보 닫기"></label>
+              <article class="content-modal" role="dialog" aria-modal="true" aria-label="버드 박스 상세 정보">
+                <label class="modal-close-button" for="modal-bird-box" aria-label="상세 정보 닫기">✕</label>
+                <div class="modal-hero" style="background-image: url('https://image.tmdb.org/t/p/original/7gKI9hpEMcZUQpNgKrkDzJpbnNS.jpg');">
+                  <div class="modal-gradient"></div>
+                  <div class="modal-content">
+                    <p class="modal-logo">버드 박스</p>
+                    <div class="modal-meta">
+                      <span>2018</span><span>15+</span><span>영화</span><span>스릴러</span><span>드라마</span>
+                    </div>
+                    <p class="modal-description">정체를 알 수 없는 존재를 본 순간 죽음이 찾아오는 세상. 눈을 가린 채 아이들과 생존을 이어가야 하는 긴장감 높은 재난 스릴러.</p>
+                    <a class="modal-play-button" href="#">시작하기</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="modal-item">
+            <input type="checkbox" id="modal-inception" class="modal-toggle-checkbox" aria-hidden="true" />
+            <label class="content-card" for="modal-inception" aria-label="인셉션 상세 정보 열기">
+              <img class="content-card-image" src="https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg" alt="인셉션 포스터" />
+              <div class="content-card-body">
+                <h3 class="content-card-title">인셉션</h3>
+                <p class="content-card-text">생각을 파고드는 SF 스릴러 명작</p>
+              </div>
+            </label>
+            <div class="modal-container">
+              <label class="modal-overlay" for="modal-inception" aria-label="상세 정보 닫기"></label>
+              <article class="content-modal" role="dialog" aria-modal="true" aria-label="인셉션 상세 정보">
+                <label class="modal-close-button" for="modal-inception" aria-label="상세 정보 닫기">✕</label>
+                <div class="modal-hero" style="background-image: url('https://image.tmdb.org/t/p/original/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg');">
+                  <div class="modal-gradient"></div>
+                  <div class="modal-content">
+                    <p class="modal-logo">인셉션</p>
+                    <div class="modal-meta">
+                      <span>2010</span><span>12+</span><span>영화</span><span>SF</span><span>스릴러</span>
+                    </div>
+                    <p class="modal-description">꿈속의 꿈으로 침투해 타인의 무의식에 아이디어를 심는 미션. 복잡한 레이어와 강렬한 비주얼이 돋보이는 크리스토퍼 놀란의 대표작.</p>
+                    <a class="modal-play-button" href="#">시작하기</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="modal-item">
+            <input type="checkbox" id="modal-interstellar" class="modal-toggle-checkbox" aria-hidden="true" />
+            <label class="content-card" for="modal-interstellar" aria-label="인터스텔라 상세 정보 열기">
+              <img class="content-card-image" src="https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg" alt="인터스텔라 포스터" />
+              <div class="content-card-body">
+                <h3 class="content-card-title">인터스텔라</h3>
+                <p class="content-card-text">우주를 배경으로 한 감성 SF</p>
+              </div>
+            </label>
+            <div class="modal-container">
+              <label class="modal-overlay" for="modal-interstellar" aria-label="상세 정보 닫기"></label>
+              <article class="content-modal" role="dialog" aria-modal="true" aria-label="인터스텔라 상세 정보">
+                <label class="modal-close-button" for="modal-interstellar" aria-label="상세 정보 닫기">✕</label>
+                <div class="modal-hero" style="background-image: url('https://image.tmdb.org/t/p/original/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg');">
+                  <div class="modal-gradient"></div>
+                  <div class="modal-content">
+                    <p class="modal-logo">인터스텔라</p>
+                    <div class="modal-meta">
+                      <span>2014</span><span>12+</span><span>영화</span><span>SF</span><span>드라마</span>
+                    </div>
+                    <p class="modal-description">멸망 위기의 지구를 떠나 인류의 새 보금자리를 찾는 우주 탐사. 과학적 상상력과 가족 서사가 깊게 어우러진 대서사시.</p>
+                    <a class="modal-play-button" href="#">시작하기</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="modal-item">
+            <input type="checkbox" id="modal-dark-knight" class="modal-toggle-checkbox" aria-hidden="true" />
+            <label class="content-card" for="modal-dark-knight" aria-label="다크 나이트 상세 정보 열기">
+              <img class="content-card-image" src="https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg" alt="다크 나이트 포스터" />
+              <div class="content-card-body">
+                <h3 class="content-card-title">다크 나이트</h3>
+                <p class="content-card-text">히어로 장르 대표 명작</p>
+              </div>
+            </label>
+            <div class="modal-container">
+              <label class="modal-overlay" for="modal-dark-knight" aria-label="상세 정보 닫기"></label>
+              <article class="content-modal" role="dialog" aria-modal="true" aria-label="다크 나이트 상세 정보">
+                <label class="modal-close-button" for="modal-dark-knight" aria-label="상세 정보 닫기">✕</label>
+                <div class="modal-hero" style="background-image: url('https://image.tmdb.org/t/p/original/qJ2tW6WMUDux911r6m7haRef0WH.jpg');">
+                  <div class="modal-gradient"></div>
+                  <div class="modal-content">
+                    <p class="modal-logo">다크 나이트</p>
+                    <div class="modal-meta">
+                      <span>2008</span><span>15+</span><span>영화</span><span>액션</span><span>범죄</span>
+                    </div>
+                    <p class="modal-description">고담시를 지키는 배트맨 앞에 혼돈의 상징 조커가 등장한다. 영웅과 악당의 철학적 대결이 압도적으로 펼쳐지는 슈퍼히어로 걸작.</p>
+                    <a class="modal-play-button" href="#">시작하기</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="modal-item">
+            <input type="checkbox" id="modal-gray-man" class="modal-toggle-checkbox" aria-hidden="true" />
+            <label class="content-card" for="modal-gray-man" aria-label="그레이 맨 상세 정보 열기">
+              <img class="content-card-image" src="https://image.tmdb.org/t/p/w500/8cXbitsS6dWQ5gfMTZdorpAAzEH.jpg" alt="그레이 맨 포스터" />
+              <div class="content-card-body">
+                <h3 class="content-card-title">그레이 맨</h3>
+                <p class="content-card-text">넷플릭스 글로벌 액션 영화</p>
+              </div>
+            </label>
+            <div class="modal-container">
+              <label class="modal-overlay" for="modal-gray-man" aria-label="상세 정보 닫기"></label>
+              <article class="content-modal" role="dialog" aria-modal="true" aria-label="그레이 맨 상세 정보">
+                <label class="modal-close-button" for="modal-gray-man" aria-label="상세 정보 닫기">✕</label>
+                <div class="modal-hero" style="background-image: url('https://image.tmdb.org/t/p/original/8cXbitsS6dWQ5gfMTZdorpAAzEH.jpg');">
+                  <div class="modal-gradient"></div>
+                  <div class="modal-content">
+                    <p class="modal-logo">그레이 맨</p>
+                    <div class="modal-meta">
+                      <span>2022</span><span>15+</span><span>영화</span><span>액션</span><span>스릴러</span>
+                    </div>
+                    <p class="modal-description">CIA의 어두운 비밀을 알게 된 요원이 세계 각지에서 추격을 받는다. 빠른 전개와 큰 스케일의 전투 장면이 강점인 첩보 액션.</p>
+                    <a class="modal-play-button" href="#">시작하기</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="modal-item">
+            <input type="checkbox" id="modal-dont-look-up" class="modal-toggle-checkbox" aria-hidden="true" />
+            <label class="content-card" for="modal-dont-look-up" aria-label="돈 룩 업 상세 정보 열기">
+              <img class="content-card-image" src="https://image.tmdb.org/t/p/w500/th4E1yqsE8DGpAseLiUrI60Hf8V.jpg" alt="돈 룩 업 포스터" />
+              <div class="content-card-body">
+                <h3 class="content-card-title">돈 룩 업</h3>
+                <p class="content-card-text">풍자 코미디 드라마 인기작</p>
+              </div>
+            </label>
+            <div class="modal-container">
+              <label class="modal-overlay" for="modal-dont-look-up" aria-label="상세 정보 닫기"></label>
+              <article class="content-modal" role="dialog" aria-modal="true" aria-label="돈 룩 업 상세 정보">
+                <label class="modal-close-button" for="modal-dont-look-up" aria-label="상세 정보 닫기">✕</label>
+                <div class="modal-hero" style="background-image: url('https://image.tmdb.org/t/p/original/th4E1yqsE8DGpAseLiUrI60Hf8V.jpg');">
+                  <div class="modal-gradient"></div>
+                  <div class="modal-content">
+                    <p class="modal-logo">돈 룩 업</p>
+                    <div class="modal-meta">
+                      <span>2021</span><span>15+</span><span>영화</span><span>코미디</span><span>풍자</span>
+                    </div>
+                    <p class="modal-description">지구 충돌 혜성을 발견한 과학자들이 경고를 외치지만 세상은 엉뚱한 것에만 열광한다. 날카로운 풍자가 인상적인 블랙코미디.</p>
+                    <a class="modal-play-button" href="#">시작하기</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="modal-item">
+            <input type="checkbox" id="modal-enola-2" class="modal-toggle-checkbox" aria-hidden="true" />
+            <label class="content-card" for="modal-enola-2" aria-label="에놀라 홈즈 2 상세 정보 열기">
+              <img class="content-card-image" src="https://image.tmdb.org/t/p/w500/tegBpjM5ODoYoM1NjaiHVLEA0QM.jpg" alt="에놀라 홈즈 2 포스터" />
+              <div class="content-card-body">
+                <h3 class="content-card-title">에놀라 홈즈 2</h3>
+                <p class="content-card-text">가볍게 보기 좋은 미스터리</p>
+              </div>
+            </label>
+            <div class="modal-container">
+              <label class="modal-overlay" for="modal-enola-2" aria-label="상세 정보 닫기"></label>
+              <article class="content-modal" role="dialog" aria-modal="true" aria-label="에놀라 홈즈 2 상세 정보">
+                <label class="modal-close-button" for="modal-enola-2" aria-label="상세 정보 닫기">✕</label>
+                <div class="modal-hero" style="background-image: url('https://image.tmdb.org/t/p/original/tegBpjM5ODoYoM1NjaiHVLEA0QM.jpg');">
+                  <div class="modal-gradient"></div>
+                  <div class="modal-content">
+                    <p class="modal-logo">에놀라 홈즈 2</p>
+                    <div class="modal-meta">
+                      <span>2022</span><span>12+</span><span>영화</span><span>미스터리</span><span>어드벤처</span>
+                    </div>
+                    <p class="modal-description">첫 정식 사건을 맡은 에놀라가 사라진 소녀의 행방을 추적한다. 경쾌한 템포와 빅토리아 시대 분위기가 매력적인 미스터리 영화.</p>
+                    <a class="modal-play-button" href="#">시작하기</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
         </div>
       </section>
     </main>

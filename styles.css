@@ -103,11 +103,20 @@ main {
 }
 
 .content-cards-section {
+  position: relative;
   border: 1px solid var(--color-border);
   border-radius: 8px;
   background-color: var(--color-surface);
   padding: 24px;
   margin-bottom: 30px;
+}
+
+.modal-toggle-checkbox {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
 }
 
 .section-title {
@@ -126,6 +135,11 @@ main {
   scrollbar-color: #555555 transparent;
 }
 
+.modal-item {
+  position: relative;
+  flex: 0 0 240px;
+}
+
 .content-cards-grid::-webkit-scrollbar {
   height: 6px;
 }
@@ -140,13 +154,14 @@ main {
 }
 
 .content-card {
-  flex: 0 0 240px;
   border: 1px solid var(--color-border);
   border-radius: 6px;
-  min-height: 140px;
-  padding: 16px;
+  overflow: hidden;
   background-color: #262626;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  display: block;
+  width: 100%;
 }
 
 .content-card:hover {
@@ -162,6 +177,150 @@ main {
 .content-card-text {
   font-size: 0.9rem;
   color: var(--color-text-sub);
+}
+
+.content-card-image {
+  display: block;
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.content-card:hover .content-card-image {
+  transform: scale(1.06);
+}
+
+.content-card-body {
+  padding: 12px 14px 14px;
+}
+
+.modal-container {
+  display: none;
+}
+
+.modal-toggle-checkbox:checked ~ .modal-container {
+  display: block;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  z-index: 90;
+  cursor: pointer;
+}
+
+.content-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(92vw, 760px);
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: #111111;
+  box-shadow: 0 26px 50px rgba(0, 0, 0, 0.58);
+  z-index: 91;
+}
+
+.modal-close-button {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: #f0f0f0;
+  background: rgba(0, 0, 0, 0.35);
+  font-size: 1.05rem;
+  line-height: 30px;
+  text-align: center;
+  cursor: pointer;
+  z-index: 3;
+}
+
+.modal-hero {
+  position: relative;
+  min-height: 410px;
+  padding: 28px 38px 34px;
+  background-image: url("https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=1400&q=80");
+  background-size: cover;
+  background-position: center;
+}
+
+.modal-gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(7, 17, 25, 0.25) 0%,
+    rgba(10, 14, 22, 0.4) 18%,
+    rgba(10, 10, 10, 0.76) 58%,
+    rgba(9, 9, 9, 0.96) 100%
+  );
+}
+
+.modal-content {
+  position: relative;
+  z-index: 2;
+  margin-top: 170px;
+  max-width: 610px;
+}
+
+.modal-logo {
+  font-size: 5rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  margin-bottom: 14px;
+  text-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+}
+
+.modal-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.modal-meta span {
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 0.86rem;
+  color: #e5e5e5;
+  background: rgba(87, 87, 87, 0.72);
+}
+
+.modal-description {
+  max-width: 560px;
+  font-size: 1.05rem;
+  color: #f0f0f0;
+  line-height: 1.55;
+  margin-bottom: 28px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.modal-play-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 132px;
+  height: 48px;
+  border-radius: 6px;
+  background: #e50914;
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.modal-play-button:hover {
+  background: #f61b25;
+  transform: translateY(-1px);
 }
 
 .site-footer {
@@ -194,6 +353,23 @@ main {
     font-size: 0.95rem;
   }
 
+  .content-modal {
+    width: min(95vw, 700px);
+  }
+
+  .modal-hero {
+    min-height: 360px;
+    padding: 22px 24px 24px;
+  }
+
+  .modal-content {
+    margin-top: 150px;
+  }
+
+  .modal-logo {
+    font-size: 3.5rem;
+  }
+
 }
 
 @media (max-width: 520px) {
@@ -205,5 +381,27 @@ main {
 
   .hero-title {
     font-size: 1.45rem;
+  }
+
+  .modal-hero {
+    min-height: 340px;
+  }
+
+  .modal-content {
+    margin-top: 138px;
+  }
+
+  .modal-logo {
+    font-size: 2.7rem;
+  }
+
+  .modal-description {
+    font-size: 0.95rem;
+  }
+
+  .modal-play-button {
+    min-width: 120px;
+    height: 44px;
+    font-size: 1.1rem;
   }
 }
